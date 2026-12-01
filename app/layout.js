@@ -105,7 +105,7 @@ export default function RootLayout({ children }) {
           </Link>
         </div>
         <div className="fixed bottom-4 right-4 z-50">
-          <Link href="https://wa.me/9760548360" aria-label="WhatsApp">
+          <Link href="https://wa.me/9068159991" aria-label="WhatsApp">
             <button className="bg-green-500 text-white p-[12px] rounded-full shadow-lg hover:bg-green-600">
               <FaWhatsapp className="md:text-[33px] text-3xl md:text-2xl" />
             </button>
