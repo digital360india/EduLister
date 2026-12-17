@@ -1,5 +1,5 @@
 import Airtable from "airtable";
-Airtable.configure({ apiKey: process.env.AIRTABLE_TOKEN });
+Airtable.configure({ apiKey: process.env.NEXT_PUBLIC_AIRTABLE_TOKEN });
 
 export const base = Airtable.base("appelOpbypE2PI6iO");
 
